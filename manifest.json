@@ -1,0 +1,11 @@
+{
+  "name": "Mon coin des animaux marins",
+  "short_name": "Coin marin",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8f3f5",
+  "theme_color": "#0d3b4f",
+  "lang": "fr",
+  "icons": [{"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]
+}
