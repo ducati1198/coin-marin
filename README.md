@@ -6,7 +6,7 @@ Ouvrir : https://ducati1198.github.io/coin-marin/
 
 - Tout fonctionne dans le navigateur (Safari sur iPad, Chrome sur Mac).
 - Les étoiles, les résultats et les enregistrements restent sur l'appareil. Rien n'est envoyé.
-- Version 5.1 du 2026-12-09.
+- Version 5.2 du 2026-12-09 (la voix ne lit plus la ponctuation ; alphabet : la lettre une seule fois).
 
 ## Nouveau dans la version 5.1
 
