@@ -6,9 +6,13 @@ Ouvrir : https://ducati1198.github.io/coin-marin/
 
 - Tout fonctionne dans le navigateur (Safari sur iPad, Chrome sur Mac).
 - Les étoiles, les résultats et les enregistrements restent sur l'appareil. Rien n'est envoyé.
-- Version 5.3 du 2026-12-09 (plus de zoom quand on touche l'écran ; la voix ne lit plus la ponctuation).
+- Version 5.4 du 2026-12-12 (coffre aux trésors relié à un Raspberry Pi).
 
-## Nouveau dans la version 5.1
+## Nouveau dans la version 5.4
+
+- **Coffre aux trésors :** Pour l'adulte → Coffre aux trésors. Après X étoiles, l'application envoie « ouvrir » par ntfy.sh (code secret) à un Raspberry Pi Zero 2 W qui parle et déverrouille un coffre imprimé en 3D.
+
+## Version 5.1
 
 - **Histoires de l'orque :** 4 petites histoires lues à voix haute, chaque mot s'allume quand il est dit, on touche un mot pour l'entendre, une question à la fin.
 
